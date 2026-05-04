@@ -1,2 +1,8 @@
 const (nome da variavel) = document.getElementById('Nome da ID');
 (cria uma variavel que le o valor enviado no html no Input com o Nome do ID)
+---
+form.addEventListener('submit', function(event) {
+(Da a função ao botão de Enviar)
+---
+event.preventDefault();
+(Impede que a pagina recarregue)
